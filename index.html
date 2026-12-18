@@ -3,144 +3,434 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="YachtJet: luxury yacht rentals with an experienced crew. Choose your dream yacht and sail away into the sunset."
+    />
     <title>YachtJet</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="./js/main.js" defer></script>
   </head>
   <body>
     <header class="header">
       <div class="container">
-        <a class="logo" href="./index.html">YachtJet</a>
+        <div class="header-bar">
+          <a class="logo" href="./index.html">yachtjet</a>
 
-        <nav>
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#yachts">Yachts</a></li>
-            <li><a href="#reviews">Reviews</a></li>
+          <nav aria-label="Main">
+            <ul class="nav-list">
+              <li><a class="nav-link" href="#about">About</a></li>
+              <li><a class="nav-link" href="#yachts">Yachts</a></li>
+              <li><a class="nav-link" href="#reviews">Reviews</a></li>
+            </ul>
+          </nav>
+
+          <ul class="social-list">
+            <li>
+              <a
+                class="social-link"
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img src="./images/instagram-dark.svg" alt="" width="24" height="24" />
+              </a>
+            </li>
+            <li>
+              <a
+                class="social-link"
+                href="https://www.youtube.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+              >
+                <img src="./images/youtube-dark.svg" alt="" width="24" height="24" />
+              </a>
+            </li>
+            <li>
+              <a
+                class="social-link"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <img src="./images/facebook-dark.svg" alt="" width="24" height="24" />
+              </a>
+            </li>
           </ul>
-        </nav>
 
-        <button type="button">Menu</button>
+          <button
+            class="menu-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-haspopup="dialog"
+            data-menu-open
+          >
+            <img src="./images/menu.svg" alt="" width="28" height="28" />
+          </button>
+        </div>
       </div>
     </header>
+
+    <dialog class="mobile-menu" aria-label="Menu">
+      <div class="header-bar">
+        <a class="logo" href="./index.html">yachtjet</a>
+        <button
+          class="menu-btn"
+          type="button"
+          aria-label="Close menu"
+          data-menu-close
+        >
+          <img src="./images/close.svg" alt="" width="28" height="28" />
+        </button>
+      </div>
+
+      <nav aria-label="Mobile">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#yachts">Yachts</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+        </ul>
+      </nav>
+
+      <ul class="social-list">
+        <li>
+          <a
+            class="social-link"
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <img src="./images/instagram-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+        <li>
+          <a
+            class="social-link"
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <img src="./images/youtube-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+        <li>
+          <a
+            class="social-link"
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <img src="./images/facebook-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+      </ul>
+    </dialog>
 
     <main>
       <section class="hero">
         <div class="container">
-          <h1>Explore the High Seas with Our Luxury Yacht Rentals</h1>
-          <p>
+          <h1 class="hero-title">
+            Explore the High Seas with Our Luxury Yacht Rentals
+          </h1>
+          <p class="hero-text">
             Experience the freedom and luxury of yachting on the open seas.
             Choose from our top-of-the-line yachts and embark on an
             unforgettable journey surrounded by breathtaking views and
             state-of-the-art amenities.
           </p>
-          <a href="#booking">Yacht rental</a>
+          <a class="btn" href="#booking">Yacht rental</a>
         </div>
       </section>
 
       <section class="about" id="about">
         <div class="container">
-          <div class="about-content">
-            <h2>YachtJet is a leading yacht rental company</h2>
-            <p>
-              We offer an unforgettable experience on the open sea with a
-              selection of modern luxury yachts.
-            </p>
+          <div class="about-card">
+            <div class="about-content">
+              <h2 class="section-title about-title">
+                YachtJet fleet is here to take you on the ultimate adventure
+              </h2>
+              <div class="about-text">
+                <p class="about-lead">
+                  From spacious decks to state-of-the-art technology, our yachts
+                  are designed to provide the perfect blend of luxury and
+                  functionality.
+                </p>
+                <p class="about-description">
+                  Take a look at our selection below and choose the yacht that
+                  matches your needs and preferences. No matter which yacht you
+                  choose, our experienced crew will ensure that your journey is
+                  smooth and enjoyable. Book now and get ready for an
+                  unforgettable adventure on the high seas.
+                </p>
+              </div>
+            </div>
+            <div class="photo about-photo">
+              <img
+                src="./images/about.jpg"
+                alt="Black superyacht with its lights on at dusk"
+                width="2000"
+                height="1414"
+              />
+            </div>
           </div>
-          <!-- Image will be added later -->
         </div>
       </section>
 
-      <section class="yachts" id="yachts">
+      <section class="section yachts" id="yachts">
         <div class="container">
-          <h2>Choose your dream yacht and sail away into the sunset</h2>
-          <ul>
+          <h2 class="section-title">
+            Choose your dream yacht and sail away into the sunset
+          </h2>
+          <ul class="slider" tabindex="0" aria-label="Yachts">
             <li>
-              <article>
-                <h3>Arrow</h3>
-                <p>Luxury yacht for an unforgettable sea journey.</p>
+              <article class="yacht-card">
+                <img
+                  class="yacht-photo"
+                  src="./images/yacht-arrow.jpg"
+                  alt="Arrow yacht on the water"
+                  width="1100"
+                  height="619"
+                  loading="lazy"
+                />
+                <div class="yacht-heading">
+                  <h3 class="yacht-name" title="Arrow">Arrow</h3>
+                  <p class="yacht-category">Luxury yachts</p>
+                </div>
+                <dl class="yacht-specs">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>48m (155ft)</dd>
+                  </div>
+                  <div>
+                    <dt>Builder</dt>
+                    <dd>Admiral</dd>
+                  </div>
+                  <div>
+                    <dt>Built</dt>
+                    <dd>2021</dd>
+                  </div>
+                  <div>
+                    <dt>Guests</dt>
+                    <dd>11 in 5 cabins</dd>
+                  </div>
+                  <div>
+                    <dt>Price</dt>
+                    <dd>€33,500,000</dd>
+                  </div>
+                </dl>
               </article>
             </li>
             <li>
-              <article>
-                <h3>BENETTI OASIS 40M BO122</h3>
-                <p>Luxury yacht for an unforgettable sea journey.</p>
+              <article class="yacht-card">
+                <img
+                  class="yacht-photo"
+                  src="./images/yacht-benetti.jpg"
+                  alt="Benetti Oasis 40M yacht on the water"
+                  width="1100"
+                  height="619"
+                  loading="lazy"
+                />
+                <div class="yacht-heading">
+                  <h3 class="yacht-name" title="Benetti Oasis 40M BO122">Benetti Oasis 40M BO122</h3>
+                  <p class="yacht-category">Luxury yachts</p>
+                </div>
+                <dl class="yacht-specs">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>41m (133ft)</dd>
+                  </div>
+                  <div>
+                    <dt>Shipyard</dt>
+                    <dd>Benetti</dd>
+                  </div>
+                  <div>
+                    <dt>Built</dt>
+                    <dd>2025</dd>
+                  </div>
+                  <div>
+                    <dt>Guests</dt>
+                    <dd>10 in 5 cabins</dd>
+                  </div>
+                  <div>
+                    <dt>Price</dt>
+                    <dd>€23,210,000</dd>
+                  </div>
+                </dl>
               </article>
             </li>
             <li>
-              <article>
-                <h3>BELLE ANNA</h3>
-                <p>Luxury yacht for an unforgettable sea journey.</p>
+              <article class="yacht-card">
+                <img
+                  class="yacht-photo"
+                  src="./images/yacht-belle-anna.jpg"
+                  alt="Belle Anna yacht on the water"
+                  width="1100"
+                  height="619"
+                  loading="lazy"
+                />
+                <div class="yacht-heading">
+                  <h3 class="yacht-name" title="Belle Anna">Belle Anna</h3>
+                  <p class="yacht-category">Luxury yachts</p>
+                </div>
+                <dl class="yacht-specs">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>50m (155ft)</dd>
+                  </div>
+                  <div>
+                    <dt>Shipyard</dt>
+                    <dd>ISA</dd>
+                  </div>
+                  <div>
+                    <dt>Built</dt>
+                    <dd>2012</dd>
+                  </div>
+                  <div>
+                    <dt>Guests</dt>
+                    <dd>12 in 6 cabins</dd>
+                  </div>
+                  <div>
+                    <dt>Price</dt>
+                    <dd>€21,000,000</dd>
+                  </div>
+                </dl>
               </article>
             </li>
           </ul>
+          <a class="btn btn-outline" href="#booking">Yacht rental</a>
         </div>
       </section>
 
-      <section class="activities">
+      <section class="section activities">
         <div class="container">
-          <div class="activities-content">
-            <h2>Yacht rental reimagined</h2>
-            <ol>
-              <li>
-                <h3>Choose your yacht</h3>
-                <p>Swimming and water sports: try your hand at water skiing</p>
-              </li>
-              <li>
-                <h3>Plan your route</h3>
-                <p>Fishing: try to catch your own dinner</p>
-              </li>
-              <li>
-                <h3>Enjoy your journey</h3>
-                <p>
-                  Sightseeing tours: take a shore or island tour, enjoy the
-                  views and sunsets from the water
-                </p>
-              </li>
-              <li>
-                <h3>Create unforgettable memories</h3>
-                <p>
-                  Rest and relaxation: read a book or listen to music while
-                  enjoying the outdoor atmosphere.
-                </p>
-              </li>
-            </ol>
+          <h2 class="visually-hidden">What you can do on board</h2>
+          <ol class="activities-list">
+            <li class="activity">
+              <p>Swimming and water sports: try your hand at water skiing</p>
+            </li>
+            <li class="activity">
+              <p>Fishing: try to catch your own dinner</p>
+            </li>
+            <li class="activity">
+              <p>
+                Sightseeing tours: take a shore or island tour, enjoy the views
+                and sunsets from the water
+              </p>
+            </li>
+            <li class="activity">
+              <p>
+                Rest and relaxation: read a book or listen to music while
+                enjoying the outdoor atmosphere.
+              </p>
+            </li>
+          </ol>
+          <div class="photo activities-photo">
+            <img
+              src="./images/activities.jpg"
+              alt="Yacht deck with a dining area and a sea view"
+              width="1700"
+              height="956"
+              loading="lazy"
+            />
           </div>
-          <!-- Image will be added later -->
         </div>
       </section>
 
-      <section class="booking" id="booking">
+      <section class="section booking" id="booking">
         <div class="container">
           <div class="booking-content">
-            <h2>Rent a yacht now</h2>
-            <form>
-              <label for="name">Name:</label>
-              <input type="text" id="name" name="name" required />
-              <label for="email">Email:</label>
-              <input type="email" id="email" name="email" required />
-              <label for="phone">Phone number:</label>
-              <input type="tel" id="phone" name="phone" required />
-
-              <label for="comment">Comment:</label>
-              <textarea id="comment" name="comment"></textarea>
-              <button type="submit">Send</button>
+            <h2 class="section-title">Rent a yacht now</h2>
+            <form class="booking-form">
+              <label class="visually-hidden" for="name">Full name</label>
+              <input
+                class="field"
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Full Name"
+                autocomplete="name"
+                required
+              />
+              <label class="visually-hidden" for="email">Email</label>
+              <input
+                class="field"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+                autocomplete="email"
+                required
+              />
+              <label class="visually-hidden" for="phone">Phone number</label>
+              <input
+                class="field"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Phone number"
+                autocomplete="tel"
+                required
+              />
+              <label class="visually-hidden" for="comment">Comment</label>
+              <textarea
+                class="field field-comment"
+                id="comment"
+                name="comment"
+                placeholder="Comment"
+              ></textarea>
+              <button class="btn" type="submit">Send</button>
+              <p class="form-status" role="status"></p>
             </form>
           </div>
-          <!-- Image will be added later -->
+          <div class="photo booking-photo">
+            <img
+              src="./images/booking.jpg"
+              alt="Black superyacht at anchor near the mountains"
+              width="1800"
+              height="1273"
+              loading="lazy"
+            />
+          </div>
         </div>
       </section>
 
-      <section class="reviews" id="reviews">
+      <section class="section reviews" id="reviews">
         <div class="container">
-          <h2>Yacht rental reviews from our customers</h2>
-          <p>
-            What our clients say about their unforgettable experiences with
-            YachtJet.
+          <h2 class="section-title">
+            YachtJet take pride in providing the best possible service and
+            experience to our customers
+          </h2>
+          <p class="reviews-text">
+            Our customers have enjoyed unforgettable moments on our yachts.
+            Don't just take our word for it - read on to find out what they have
+            to say about their journey with us.
           </p>
-          <ul>
+          <ul class="slider" tabindex="0" aria-label="Reviews">
             <li>
-              <article>
-                <h3>John Wax</h3>
-                <p>
+              <article class="review-card">
+                <img
+                  class="review-photo"
+                  src="./images/john-wax.jpg"
+                  alt=""
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                />
+                <h3 class="review-name">John Wax</h3>
+                <p class="review-text">
                   I rented the Lagoon 620 with my family for a week-long
                   vacation and it was the best decision ever. The yacht was
                   spacious, comfortable, and luxurious, and the crew took care
@@ -149,9 +439,17 @@
               </article>
             </li>
             <li>
-              <article>
-                <h3>Victoria Romashenko</h3>
-                <p>
+              <article class="review-card">
+                <img
+                  class="review-photo"
+                  src="./images/victoria-romashenko.jpg"
+                  alt=""
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                />
+                <h3 class="review-name">Victoria Romashenko</h3>
+                <p class="review-text">
                   The Sunseeker Manhattan 66 was the perfect choice for our
                   romantic getaway. The yacht was beautifully designed, with all
                   the amenities we needed, and the crew was attentive and
@@ -160,9 +458,17 @@
               </article>
             </li>
             <li>
-              <article>
-                <h3>Ihor Vanyuk</h3>
-                <p>
+              <article class="review-card">
+                <img
+                  class="review-photo"
+                  src="./images/ihor-trachuk.jpg"
+                  alt=""
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                />
+                <h3 class="review-name">Ihor Trachuk</h3>
+                <p class="review-text">
                   The Azimut 80 was the most luxurious yacht I've ever been on.
                   The cabins were spacious and elegant, and the outdoor areas
                   were perfect for relaxing and entertaining. Worth every penny!
@@ -175,42 +481,56 @@
     </main>
 
     <footer class="footer">
-      <div class="container">
-        <a href="./index.html" class="logo">YachtJet</a>
-        <nav>
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#yachts">Yachts</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-          </ul>
-        </nav>
-        <ul class="social-list">
-          <li>
-            <a
-              href="https://www.facebook.com/YachtJet"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Facebook</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.instagram.com/YachtJet"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Instagram</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.twitter.com/YachtJet"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Twitter</a
-            >
-          </li>
+      <a class="logo" href="./index.html">yachtjet</a>
+      <nav aria-label="Footer">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#yachts">Yachts</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
         </ul>
-        <p>&copy; 2024 YachtJet. All rights reserved.</p>
+      </nav>
+      <ul class="social-list">
+        <li>
+          <a
+            class="social-link"
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <img src="./images/instagram-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+        <li>
+          <a
+            class="social-link"
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <img src="./images/youtube-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+        <li>
+          <a
+            class="social-link"
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <img src="./images/facebook-light.svg" alt="" width="24" height="24" />
+          </a>
+        </li>
+      </ul>
+      <p class="footer-text">
+        No matter which yacht you choose, our experienced crew will ensure that
+        your journey is smooth and enjoyable.
+      </p>
+      <div class="footer-legal">
+        <p>2023. Yacht Adventures</p>
+        <p>Privacy Policy</p>
       </div>
     </footer>
   </body>

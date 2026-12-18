@@ -1,0 +1,112 @@
+/* The white card overlaps the bottom of the hero */
+.about {
+  position: relative;
+  margin-top: -59px;
+}
+
+.about-card {
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: linear-gradient(var(--color-light) 70%, transparent 70%);
+}
+
+.about-content {
+  display: grid;
+  gap: 40px;
+  min-height: 380px;
+  align-content: start;
+  padding: 40px 20px;
+}
+
+.about-title {
+  color: var(--color-accent);
+}
+
+.about-text {
+  display: grid;
+  gap: 20px;
+  letter-spacing: -0.02em;
+}
+
+.about-lead {
+  color: var(--color-accent);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.about-description {
+  color: rgb(4 3 6 / 40%);
+}
+
+.about-photo {
+  height: 395px;
+}
+
+.about-photo img {
+  top: -1.07%;
+  height: 109.43%;
+  object-position: 65.9% 0;
+}
+
+@media (min-width: 768px) {
+  .about {
+    margin-top: -67px;
+  }
+
+  .about-content {
+    gap: 50px;
+    min-height: 481px;
+    padding: 50px 32px;
+  }
+
+  .about-title {
+    max-width: 537px;
+  }
+
+  .about-text {
+    max-width: 389px;
+  }
+
+  .about-lead {
+    font-size: 23px;
+  }
+
+  .about-description {
+    font-size: 13px;
+    line-height: 1.15;
+  }
+
+  .about-photo {
+    height: 470px;
+  }
+
+  .about-photo img {
+    top: -2.04%;
+    height: 119.6%;
+    object-position: 62.6% 10%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .about {
+    margin-top: -35px;
+  }
+
+  .about-content {
+    grid-template-columns: 537px minmax(0, 404px);
+    justify-content: space-between;
+    min-height: 337px;
+    padding: 50px;
+  }
+
+  .about-photo img {
+    top: 0;
+    height: 100%;
+    object-position: center;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1365px) {
+  .about-content {
+    grid-template-columns: 537px 354px;
+  }
+}

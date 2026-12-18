@@ -1,0 +1,145 @@
+.booking .container {
+  display: grid;
+  gap: 80px;
+}
+
+.booking .section-title {
+  margin-bottom: 40px;
+}
+
+.booking-form {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  height: 42px;
+  padding: 13px 17px;
+  border: 1px solid rgb(251 251 251 / 20%);
+  border-radius: 12px;
+  background-color: transparent;
+  color: var(--color-light);
+  /* 16px stops iOS from zooming in on focus; the placeholder stays 12px */
+  font-size: 16px;
+  line-height: 14px;
+  transition: border-color var(--transition);
+}
+
+.field::placeholder {
+  color: rgb(251 251 251 / 40%);
+  font-size: 12px;
+  opacity: 1;
+}
+
+.field:hover,
+.field:focus,
+.field:not(:placeholder-shown) {
+  border-color: rgb(251 251 251 / 50%);
+}
+
+.field:user-invalid {
+  border-color: #ff8a80;
+}
+
+.field:-webkit-autofill {
+  box-shadow: inset 0 0 0 100px var(--color-dark);
+  -webkit-text-fill-color: var(--color-light);
+}
+
+.field-comment {
+  height: 108px;
+  line-height: 18px;
+  resize: none;
+}
+
+.booking-form .btn {
+  margin-top: 22px;
+  padding-inline: 44px;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status {
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.booking-photo {
+  height: 412px;
+}
+
+.booking-photo img {
+  top: -0.69%;
+  height: 107.97%;
+  object-position: 67.3% 0;
+}
+
+@media (min-width: 768px) {
+  .booking .container {
+    gap: 100px;
+  }
+
+  .booking-content {
+    width: 472px;
+    margin: 0 auto;
+  }
+
+  .booking .section-title {
+    margin-bottom: 50px;
+  }
+
+  .field {
+    height: 54px;
+    padding: 17px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .field::placeholder {
+    font-size: 14px;
+  }
+
+  .field-comment {
+    height: 116px;
+  }
+
+  .booking-form .btn {
+    margin-top: 32px;
+    padding: 18px 75px;
+  }
+
+  .booking-photo {
+    height: 534px;
+  }
+
+  .booking-photo img {
+    top: -1.47%;
+    height: 110.28%;
+    object-position: 31% 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .booking .container {
+    grid-template-columns: minmax(0, 768px) 472px;
+    gap: 50px;
+  }
+
+  .booking-content {
+    margin: 0;
+  }
+
+  .booking-photo {
+    order: -1;
+    height: 536px;
+  }
+
+  .booking-photo img {
+    object-position: 61% 0;
+  }
+}
